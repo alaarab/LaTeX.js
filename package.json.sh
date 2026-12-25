@@ -127,7 +127,7 @@ devDependencies:
     ### actual runtime dependencies, but bundled by rollup
 
     'he': '1.2.x'
-    'katex': '0.10.0'
+    'katex': '0.16.10'
     '@svgdotjs/svg.js': '3.x',
 
     'hypher': '0.x'
